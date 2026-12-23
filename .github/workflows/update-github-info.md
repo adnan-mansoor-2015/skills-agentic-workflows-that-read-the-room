@@ -13,6 +13,8 @@ checkout: {}
 engine:
   id: copilot
   copilot-sdk: true
+  model: claude-sonnet-5
+model-routing: false
 network:
   allowed:
     - defaults
