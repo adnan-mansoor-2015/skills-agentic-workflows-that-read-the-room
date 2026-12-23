@@ -51,9 +51,10 @@ practical information for readers. Preserve the existing editorial direction,
 avoid repeating existing material, and include direct source links and context
 for claims from the GitHub Blog or Changelog. Do not invent details.
 
-Edit only `site/content/github-info.md`. If required files or sources cannot be
-read, report the blocker and do not open a pull request. If there is no useful
-update, call `noop` with a brief reason.
+Edit only `site/content/github-info.md`. Do not compile this workflow or edit
+workflow source/lock files. If required files or sources cannot be read, report
+the blocker and do not open a pull request. If there is no useful update, call
+`noop` with a brief reason.
 
 When you make a meaningful update, open one draft pull request targeting `main`
 for Mona to review, using the configured `create-pull-request` safe output. Use a
