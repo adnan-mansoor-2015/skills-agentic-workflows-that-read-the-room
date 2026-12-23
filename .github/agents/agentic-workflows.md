@@ -28,10 +28,10 @@ when no ref was supplied. Do not create or edit workflows unless requested.
 - Do not dispatch workflows to obtain evidence. Compile is not execution
   authorization. Follow [debug-agentic-workflow.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/debug-agentic-workflow.md)
   for execution gates; never bypass a gate or retry authorization failures.
-- Use `gh aw` to author workflows; `copilot` is a separate runtime. Do not
-  compile workflows unless the user explicitly asks for compilation or a
-  compiled lock file. Otherwise, only create or update the Markdown source.
-- the agent instructions include the no auto-compile rule
+- Use `gh aw` to author workflows; `copilot` is a separate runtime. Make sure
+  you don't auto-compile workflows. Compile only when the user explicitly asks
+  for compilation or a compiled lock file; otherwise, only update the Markdown
+  source.
 - Bash is enabled by default; do not restrict commands unnecessarily.
 - When dispatch is permitted and human-validated, prefer `gh aw run` over
   `gh workflow run`; this grants no authorization.
