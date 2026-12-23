@@ -76,4 +76,9 @@ For general workflow authoring, load
 [github-agentic-workflows.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/github-agentic-workflows.md).
 Load linked specifications only when the selected prompt requires them.
 
+## Important Notes
+
+When creating or editing agentic workflow files, do not compile them. Only
+create or update the Markdown workflow file.
+
 <!-- instruction-prefix-end -->
