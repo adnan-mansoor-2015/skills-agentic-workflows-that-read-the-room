@@ -31,7 +31,7 @@ when no ref was supplied. Do not create or edit workflows unless requested.
 - Use `gh aw` to author workflows; `copilot` is a separate runtime. Do not
   compile workflows unless the user explicitly asks for compilation or a
   compiled lock file. Otherwise, only create or update the Markdown source.
-- Checked that the agent instructions include the no auto-compile rule.
+- the agent instructions include the no auto-compile rule
 - Bash is enabled by default; do not restrict commands unnecessarily.
 - When dispatch is permitted and human-validated, prefer `gh aw run` over
   `gh workflow run`; this grants no authorization.
