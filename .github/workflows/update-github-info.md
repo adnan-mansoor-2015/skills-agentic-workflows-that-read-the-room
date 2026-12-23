@@ -19,6 +19,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   cli-proxy: false
   bash: false
@@ -40,16 +41,21 @@ safe-outputs:
 
 Read `notes/mona-notes.md` before making changes. Also read the current
 `site/content/github-info.md` so updates are consistent with the existing site.
-Use these official sources:
+Use these sources:
 
 - `notes/mona-notes.md`
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
+
+Web fetch all three URLs above. Include direct links and source context for
+claims based on any of these web sources.
 
 Update `site/content/github-info.md` with timely, verifiable, concise and
 practical information for readers. Preserve the existing editorial direction,
 avoid repeating existing material, and include direct source links and context
-for claims from the GitHub Blog or Changelog. Do not invent details.
+for claims from the GitHub Blog, Changelog, or Awesome Copilot workflows. Do not
+invent details.
 
 Edit only `site/content/github-info.md`. Do not compile this workflow or edit
 workflow source/lock files. If required files or sources cannot be read, report
